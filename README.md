@@ -185,7 +185,25 @@ maria@github:~$ echo $MISSION
 
 "Transform knowledge into real-world solutions."
 
+maria@github:~$ _## `04` // Objetivos Atuais
+
+```bash
+maria@github:~$ ./iniciar_proximo_nivel.sh
+
+[ OK ] Aprimorando conhecimentos em Ciência da Computação...
+[ OK ] Praticando lógica de programação...
+[....] Evoluindo em HTML, CSS e JavaScript
+[....] Desenvolvendo projetos práticos para o portfólio
+[....] Explorando APIs REST e operações CRUD
+[....] Aprimorando o uso do Git e GitHub
+[....] Buscando uma oportunidade de estágio em tecnologia
+
+maria@github:~$ echo $OBJETIVO
+
+"Transformar conhecimento em soluções reais."
+
 maria@github:~$ _
+```
 ```
 
 ---

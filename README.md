@@ -81,7 +81,7 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 
 </div>
 
-<sub>Stack em evolução: os ícones representam tecnologias que já utilizei ou que estou explorando. Ajuste a lista conforme sua experiência atual.</sub>
+<sub>Stack em evolução: os ícones representam tecnologias que já utilizei ou que estou explorando.</sub>
 
 ---
 

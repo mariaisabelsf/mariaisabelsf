@@ -1,8 +1,8 @@
 <!--
   README de perfil — Maria Isabel
   Estética: JARVIS / Cyberpunk / IA Futurista
-  Personalize os links dos projetos e das redes sociais antes de publicar.
--->
+  Foco:Front-end
+  -->
 
 <div align="center">
 
@@ -37,7 +37,7 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 - 🎓 Ciência da Computação — UNESC.
 - 💻 Explorando desenvolvimento web e criação de interfaces.
 - 🧠 Aprendendo lógica, estruturas de dados e desenvolvimento de software.
-- ⚙️ Interessada em APIs, CRUD e integração entre front-end e back-end.
+- ⚙️ Interessada em front-end: interfaces responsivas, acessíveis e com boa experiência de usuário.
 - 🚀 Buscando oportunidades para aprender, colaborar e crescer na área de tecnologia.
 
 <br clear="right"/>
@@ -47,7 +47,7 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 │                                                    │
 │  USUÁRIA     : Maria Isabel                        │
 │  FUNÇÃO      : Estudante de Ciência da Computação  │
-│  INTERESSES  : Desenvolvimento Web | Software      │
+│  INTERESSES  : Front-end | Interfaces Web          │
 │  MENTALIDADE : Aprender > Criar > Melhorar         │
 │  STATUS      : Evoluindo continuamente...          │
 │                                                    │

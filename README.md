@@ -1,26 +1,26 @@
 <!--
   README de perfil — Maria Isabel
-  Estética: JARVIS / Cyberpunk / Futuristic AI
+  Estética: JARVIS / Cyberpunk / IA Futurista
   Personalize os links dos projetos e das redes sociais antes de publicar.
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:111827,70:6D28D9,100:00F5FF&height=210&section=header&text=MARIA%20ISABEL&fontSize=42&fontColor=E0F7FF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20DEVELOPMENT%20%7C%20TECHNOLOGY&descSize=12&descAlignY=58&animation=fadeIn" alt="Banner futurista de Maria Isabel"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:111827,70:6D28D9,100:00F5FF&height=210&section=header&text=MARIA%20ISABEL&fontSize=42&fontColor=E0F7FF&fontAlignY=38&desc=CI%C3%8ANCIA%20DA%20COMPUTA%C3%87%C3%83O%20%7C%20DESENVOLVIMENTO%20%7C%20TECNOLOGIA&descSize=12&descAlignY=58&animation=fadeIn" alt="Banner futurista de Maria Isabel"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Initializing+personal+system...;Computer+Science+Student+%7C+Developer+in+Progress;Turning+ideas+into+functional+solutions;Learning.+Building.+Evolving." alt="Animação de texto"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Iniciando+sistema+pessoal...;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+Desenvolvedora+em+Progresso;Transformando+ideias+em+solu%C3%A7%C3%B5es+funcionais;Aprendendo.+Criando.+Evoluindo." alt="Animação de texto"/>
 
 <br/>
 
 <a href="https://github.com/mariaisabelsf">
   <img src="https://img.shields.io/badge/GitHub-mariaisabelsf-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" alt="GitHub"/>
 </a>
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0D1117?style=for-the-badge&labelColor=111827&color=00D9FF" alt="Status"/>
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20DEVELOPMENT-0D1117?style=for-the-badge&labelColor=111827&color=8B5CF6" alt="Foco"/>
+<img src="https://img.shields.io/badge/STATUS-APRENDENDO%20%26%20CRIANDO-0D1117?style=for-the-badge&labelColor=111827&color=00D9FF" alt="Status"/>
+<img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO%20DE%20SOFTWARE-0D1117?style=for-the-badge&labelColor=111827&color=8B5CF6" alt="Foco"/>
 
 <br/><br/>
 
-> `SYSTEM ONLINE` · `CREATIVITY ENABLED` · `FUTURE LOADING...`
+> `SISTEMA ONLINE` · `CRIATIVIDADE ATIVADA` · `FUTURO CARREGANDO...`
 
 </div>
 
@@ -43,35 +43,35 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 <br clear="right"/>
 
 ```text
-┌──[ PERSONAL SYSTEM PROFILE ]─────────────────┐
-│                                               │
-│  USER       : Maria Isabel                    │
-│  ROLE       : Computer Science Student        │
-│  INTERESTS  : Web Development | Software      │
-│  MINDSET    : Learn > Build > Improve         │
-│  STATUS     : Continuously evolving...        │
-│                                               │
-└───────────────────────────────────────────────┘
+┌──[ PERFIL DO SISTEMA PESSOAL ]─────────────────────┐
+│                                                    │
+│  USUÁRIA     : Maria Isabel                        │
+│  FUNÇÃO      : Estudante de Ciência da Computação  │
+│  INTERESSES  : Desenvolvimento Web | Software      │
+│  MENTALIDADE : Aprender > Criar > Melhorar         │
+│  STATUS      : Evoluindo continuamente...          │
+│                                                    │
+└────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## `02` // Tech Stack
+## `02` // Tecnologias
 
 <div align="center">
 
-### Languages & Development
+### Linguagens e Desenvolvimento
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" height="48" alt="JavaScript"/></a>
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5"/></a>
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3"/></a>
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" height="48" alt="JavaScript"/></a>
 <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/></a>
 <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++"/></a>
 <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="48" alt="Java"/></a>
 <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="48" alt="React"/></a>
 <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js"/></a>
 
-### Tools & Environment
+### Ferramentas e Ambiente
 
 <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="42" alt="Visual Studio Code"/></a>
 <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git"/></a>
@@ -85,7 +85,7 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 
 ---
 
-## `03` // Featured Projects
+## `03` // Projetos em Destaque
 
 <div align="center">
 
@@ -96,12 +96,12 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 ### 💸 Controle de Gastos
 
 <a href="https://github.com/mariaisabelsf">
-<img src="https://img.shields.io/badge/PROJECT-FINANCE%20TRACKER-0D1117?style=for-the-badge&logo=sqlite&logoColor=00F5FF" alt="Controle de Gastos"/>
+<img src="https://img.shields.io/badge/PROJETO-CONTROLE%20DE%20GASTOS-0D1117?style=for-the-badge&logo=sqlite&logoColor=00F5FF" alt="Controle de Gastos"/>
 </a>
 
 Aplicação para registrar e organizar despesas, acompanhar gastos e visualizar informações financeiras em uma interface web.
 
-**Stack**
+**Tecnologias**
 
 `HTML` `CSS` `JavaScript` `Node.js` `SQLite`
 
@@ -111,44 +111,44 @@ Aplicação para registrar e organizar despesas, acompanhar gastos e visualizar 
 ### 🗺️ Caminho Mais Barato
 
 <a href="https://github.com/mariaisabelsf">
-<img src="https://img.shields.io/badge/PROJECT-PATHFINDER-0D1117?style=for-the-badge&logo=googlemaps&logoColor=8B5CF6" alt="Caminho Mais Barato"/>
+<img src="https://img.shields.io/badge/PROJETO-CAMINHO%20MAIS%20BARATO-0D1117?style=for-the-badge&logo=googlemaps&logoColor=8B5CF6" alt="Caminho Mais Barato"/>
 </a>
 
 Projeto acadêmico voltado à busca de rotas econômicas entre capitais, considerando custos de combustível e pedágios.
 
-**Stack**
+**Tecnologias**
 
-`C++` `Algorithms` `Dijkstra` `Heap`
+`C++` `Algoritmos` `Dijkstra` `Heap`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🚚 Delivery Optimization
+### 🚚 Otimização de Entregas
 
 <a href="https://github.com/mariaisabelsf">
-<img src="https://img.shields.io/badge/PROJECT-ROUTE%20OPTIMIZATION-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Delivery Optimization"/>
+<img src="https://img.shields.io/badge/PROJETO-OTIMIZA%C3%87%C3%83O%20DE%20ROTAS-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Otimização de Entregas"/>
 </a>
 
 Projeto de otimização de entregas utilizando algoritmos para trabalhar com seleção de pedidos, prazos e caminhos.
 
-**Stack**
+**Tecnologias**
 
-`Python` `Greedy` `Knapsack` `Dijkstra`
+`Python` `Guloso` `Mochila` `Dijkstra`
 
 </td>
 <td width="50%" valign="top">
 
-### 📅 Appointment Dashboard
+### 📅 Painel de Agendamentos
 
 <a href="https://github.com/mariaisabelsf">
-<img src="https://img.shields.io/badge/PROJECT-APPOINTMENT%20SYSTEM-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Appointment Dashboard"/>
+<img src="https://img.shields.io/badge/PROJETO-SISTEMA%20DE%20AGENDAMENTO-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Painel de Agendamentos"/>
 </a>
 
 Interface de gerenciamento de agendamentos, com navegação entre login, painel principal e cadastro de novos compromissos.
 
-**Stack**
+**Tecnologias**
 
 `React` `JavaScript` `CSS`
 
@@ -162,30 +162,13 @@ Interface de gerenciamento de agendamentos, com navegação entre login, painel 
 
 ---
 
-## `04` // Current Objectives
+## `04` // Objetivos Atuais
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,100:172554&height=3" alt="Separador"/>
 
 </div>
-
-```bash
-maria@github:~$ ./initialize_future.sh
-
-[ OK ] Loading Computer Science knowledge...
-[ OK ] Practicing programming logic...
-[....] Improving HTML, CSS and JavaScript skills
-[....] Building practical web development projects
-[....] Exploring REST APIs and CRUD operations
-[....] Strengthening Git and GitHub workflow
-[....] Preparing for a technology internship
-
-maria@github:~$ echo $MISSION
-
-"Transform knowledge into real-world solutions."
-
-maria@github:~$ _## `04` // Objetivos Atuais
 
 ```bash
 maria@github:~$ ./iniciar_proximo_nivel.sh
@@ -204,75 +187,74 @@ maria@github:~$ echo $OBJETIVO
 
 maria@github:~$ _
 ```
-```
 
 ---
 
-## `05` // GitHub Analytics
+## `05` // Estatísticas do GitHub
 
 <div align="center">
 
 <a href="https://github.com/mariaisabelsf">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mariaisabelsf&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mariaisabelsf&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github&include_all_commits=true&locale=pt-br" alt="Estatísticas do GitHub"/>
 </a>
 <a href="https://github.com/mariaisabelsf">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariaisabelsf&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/mariaisabelsf">
-<img width="70%" src="https://streak-stats.demolab.com?user=mariaisabelsf&theme=transparent&hide_border=true&background=0D1117&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariaisabelsf&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&langs_count=8&locale=pt-br" alt="Linguagens mais usadas"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/mariaisabelsf">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mariaisabelsf&bg_color=0D1117&color=C9D1D9&line=00F5FF&point=8B5CF6&area=true&area_color=0D6E91&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=mariaisabelsf&theme=transparent&hide_border=true&background=0D1117&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&locale=pt_BR" alt="Sequência de contribuições"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/mariaisabelsf">
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mariaisabelsf&bg_color=0D1117&color=C9D1D9&line=00F5FF&point=8B5CF6&area=true&area_color=0D6E91&hide_border=true&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de atividade do GitHub"/>
 </a>
 
 </div>
 
 ---
 
-## `06` // Achievements Unlocked
+## `06` // Conquistas Desbloqueadas
 
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=mariaisabelsf&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub Trophies"/>
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=mariaisabelsf&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=4" alt="Troféus do GitHub"/>
 </a>
 
 </div>
 
 ---
 
-## `07` // Contribution Matrix
+## `07` // Matriz de Contribuições
 
 <div align="center">
 
-<img width="95%" src="https://raw.githubusercontent.com/mariaisabelsf/mariaisabelsf/output/snake.svg" alt="Snake animation das contribuições"/>
+<img width="95%" src="https://raw.githubusercontent.com/mariaisabelsf/mariaisabelsf/output/snake.svg" alt="Animação da cobrinha nas contribuições"/>
 
 </div>
 
 ---
 
-## `08` // Connect With Me
+## `08` // Conecte-se Comigo
 
 <div align="center">
 
 <a href="https://github.com/mariaisabelsf">
-<img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Perfil-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" alt="GitHub"/>
 </a>
 <!-- Substitua o link abaixo pelo seu perfil real do LinkedIn. -->
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Conectar-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
 </a>
 <!-- Adicione aqui outras redes profissionais, se desejar. -->
 
 <br/><br/>
 
-**Open to learning. Ready to build. Focused on the future.**
+**Aberta a aprender. Pronta para criar. Focada no futuro.**
 
 </div>
 
@@ -282,11 +264,11 @@ maria@github:~$ _
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,45:6D28D9,100:050816&height=100&section=footer" alt="Rodapé futurista"/>
 
-<sub>Designed with curiosity, powered by code, and built one commit at a time.</sub>
+<sub>Criado com curiosidade, movido a código e construído um commit por vez.</sub>
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-0D1117?style=flat-square&logo=statuspage&logoColor=00F5FF" alt="System Online"/>
-<img src="https://img.shields.io/badge/NEXT%20LEVEL-IN%20PROGRESS-0D1117?style=flat-square&logo=rocket&logoColor=8B5CF6" alt="Next Level"/>
+<img src="https://img.shields.io/badge/SISTEMA-ONLINE-0D1117?style=flat-square&logo=statuspage&logoColor=00F5FF" alt="Sistema online"/>
+<img src="https://img.shields.io/badge/PR%C3%93XIMO%20N%C3%8DVEL-EM%20ANDAMENTO-0D1117?style=flat-square&logo=rocket&logoColor=8B5CF6" alt="Próximo nível em andamento"/>
 
 </div>

@@ -85,44 +85,51 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 
 ---
 
+
 ## `03` // Projetos em Destaque
 
 <div align="center">
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### 💇‍♀️ Bella Studio
 
-<a href="https://github.com/mariaisabelsf">
-<img src="https://img.shields.io/badge/PROJETO-CONTROLE%20DE%20GASTOS-0D1117?style=for-the-badge&logo=sqlite&logoColor=00F5FF" alt="BELLA STUDIO"/>
+<a href="https://github.com/mariaisabelsf/bella-studio">
+<img src="https://img.shields.io/badge/PROJETO-BELLA%20STUDIO-0D1117?style=for-the-badge&logo=html5&logoColor=00F5FF" alt="Bella Studio"/>
 </a>
 
-Site institucional responsivo para um salão de beleza, com apresentação do espaço, serviços e preços, galeria de fotos 
-e contato direto por WhatsApp.
+Site institucional responsivo para um salão de beleza, com apresentação do espaço, serviços e preços, galeria de fotos e contato direto por WhatsApp.
 
-Tecnologias
+**Tecnologias**
 
-HTML CSS JavaScript 
-🔗 Ver site online · 💻 Ver código
+HTML · CSS · JavaScript
+
+💻 [Ver código](https://github.com/mariaisabelsf/bella-studio)
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 💸 Controle de Gastos
 
-<a href="https://github.com/mariaisabelsf">
+<a href="https://github.com/mariaisabelsf/controle-de-gastos">
 <img src="https://img.shields.io/badge/PROJETO-CONTROLE%20DE%20GASTOS-0D1117?style=for-the-badge&logo=sqlite&logoColor=00F5FF" alt="Controle de Gastos"/>
 </a>
 
 Aplicação para registrar e organizar despesas, acompanhar gastos e visualizar informações financeiras em uma interface web.
 
-Tecnologias
+**Tecnologias**
 
-HTML CSS JavaScript Node.js SQLite
+HTML · CSS · JavaScript · Node.js · SQLite
+
+💻 [Ver código](https://github.com/mariaisabelsf/controle-de-gastos)
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 ### 🗺️ Caminho Mais Barato
@@ -133,13 +140,14 @@ HTML CSS JavaScript Node.js SQLite
 
 Projeto acadêmico voltado à busca de rotas econômicas entre capitais, considerando custos de combustível e pedágios.
 
-Tecnologias
+**Tecnologias**
 
-C++ Algoritmos Dijkstra Heap
+C++ · Algoritmos · Dijkstra · Heap
+
+💻 Ver código no GitHub
 
 </td>
-</tr>
-<tr>
+
 <td width="50%" valign="top">
 
 ### 🚚 Otimização de Entregas
@@ -150,19 +158,20 @@ C++ Algoritmos Dijkstra Heap
 
 Projeto de otimização de entregas utilizando algoritmos para trabalhar com seleção de pedidos, prazos e caminhos.
 
-Tecnologias
+**Tecnologias**
 
-Python Guloso Mochila Dijkstra
+Python · Guloso · Mochila · Dijkstra
+
+💻 Ver código no GitHub
 
 </td>
-
 </tr>
 </table>
 
 </div>
-> **Importante:** os botões acima levam ao seu perfil, não a repositórios específicos. Quando publicar cada projeto, substitua os links pelo endereço real do respectivo repositório. Mantenha somente projetos que estejam disponíveis para apresentar.
 
 ---
+
 
 ## `04` // Objetivos Atuais
 

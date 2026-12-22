@@ -93,25 +93,19 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 <tr>
 <td width="50%" valign="top">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 💇‍♀️ Bella Studio
 
-<a href="https://mariaisabelsf.github.io/bella-studio/">
-<img src="https://img.shields.io/badge/PROJETO-BELLA%20STUDIO-0D1117?style=for-the-badge&logo=html5&logoColor=FF69B4" alt="Bella Studio"/>
+<a href="https://github.com/mariaisabelsf">
+<img src="https://img.shields.io/badge/PROJETO-CONTROLE%20DE%20GASTOS-0D1117?style=for-the-badge&logo=sqlite&logoColor=00F5FF" alt="BELLA STUDIO"/>
 </a>
 
-Site institucional responsivo para um salão de beleza, com apresentação do espaço, serviços e preços, galeria de fotos e contato direto por WhatsApp.
+Site institucional responsivo para um salão de beleza, com apresentação do espaço, serviços e preços, galeria de fotos 
+e contato direto por WhatsApp.
 
-**Tecnologias**
+Tecnologias
 
-`HTML` `CSS` `JavaScript`
-
-🔗 [Ver site online](https://mariaisabelsf.github.io/bella-studio/)
-
-💻 [Ver código](https://github.com/mariaisabelsf/bella-studio)
+HTML CSS JavaScript 
+🔗 Ver site online · 💻 Ver código
 
 </td>
 <td width="50%" valign="top">
@@ -124,13 +118,11 @@ Site institucional responsivo para um salão de beleza, com apresentação do es
 
 Aplicação para registrar e organizar despesas, acompanhar gastos e visualizar informações financeiras em uma interface web.
 
-**Tecnologias**
+Tecnologias
 
-`HTML` `CSS` `JavaScript` `Node.js` `SQLite`
+HTML CSS JavaScript Node.js SQLite
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🗺️ Caminho Mais Barato
@@ -141,11 +133,13 @@ Aplicação para registrar e organizar despesas, acompanhar gastos e visualizar 
 
 Projeto acadêmico voltado à busca de rotas econômicas entre capitais, considerando custos de combustível e pedágios.
 
-**Tecnologias**
+Tecnologias
 
-`C++` `Algoritmos` `Dijkstra` `Heap`
+C++ Algoritmos Dijkstra Heap
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🚚 Otimização de Entregas
@@ -156,14 +150,16 @@ Projeto acadêmico voltado à busca de rotas econômicas entre capitais, conside
 
 Projeto de otimização de entregas utilizando algoritmos para trabalhar com seleção de pedidos, prazos e caminhos.
 
-**Tecnologias**
+Tecnologias
 
-`Python` `Guloso` `Mochila` `Dijkstra`
+Python Guloso Mochila Dijkstra
 
 </td>
+
 </tr>
 </table>
 
+</div>
 > **Importante:** os botões acima levam ao seu perfil, não a repositórios específicos. Quando publicar cada projeto, substitua os links pelo endereço real do respectivo repositório. Mantenha somente projetos que estejam disponíveis para apresentar.
 
 ---

@@ -138,21 +138,7 @@ Projeto de otimização de entregas utilizando algoritmos para trabalhar com sel
 `Python` `Guloso` `Mochila` `Dijkstra`
 
 </td>
-<td width="50%" valign="top">
 
-### 📅 Painel de Agendamentos
-
-<a href="https://github.com/mariaisabelsf">
-<img src="https://img.shields.io/badge/PROJETO-SISTEMA%20DE%20AGENDAMENTO-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Painel de Agendamentos"/>
-</a>
-
-Interface de gerenciamento de agendamentos, com navegação entre login, painel principal e cadastro de novos compromissos.
-
-**Tecnologias**
-
-`React` `JavaScript` `CSS`
-
-</td>
 </tr>
 </table>
 

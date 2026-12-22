@@ -93,6 +93,24 @@ Minha jornada na área começou com um curso técnico em Informática e continua
 <tr>
 <td width="50%" valign="top">
 
+### 💇‍♀️ Bella Studio
+
+<a href="https://github.com/mariaisabelsf">
+<img src="https://img.shields.io/badge/PROJETO-CONTROLE%20DE%20GASTOS-0D1117?style=for-the-badge&logo=sqlite&logoColor=00F5FF" alt="Controle de Gastos"/>
+</a>
+
+Site institucional responsivo para um salão de beleza, com apresentação do espaço, serviços e preços, galeria de fotos 
+e contato direto por WhatsApp.
+
+**Tecnologias**
+
+`HTML` `CSS` `JavaScript` 
+🔗 [Ver site online](https://mariaisabelsf.github.io/bella-studio/) · 💻 [Ver código](https://github.com/mariaisabelsf/bella-studio)
+
+</td>
+<td width="50%" valign="top">
+
+
 ### 💸 Controle de Gastos
 
 <a href="https://github.com/mariaisabelsf">

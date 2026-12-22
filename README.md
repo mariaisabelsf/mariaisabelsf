@@ -201,56 +201,7 @@ maria@github:~$ _
 
 ---
 
-## `05` // Estatísticas do GitHub
-
-<div align="center">
-
-<a href="https://github.com/mariaisabelsf">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mariaisabelsf&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github&include_all_commits=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-</a>
-<a href="https://github.com/mariaisabelsf">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariaisabelsf&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&langs_count=8&locale=pt-br" alt="Linguagens mais usadas"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/mariaisabelsf">
-<img width="70%" src="https://streak-stats.demolab.com?user=mariaisabelsf&theme=transparent&hide_border=true&background=0D1117&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&locale=pt_BR" alt="Sequência de contribuições"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/mariaisabelsf">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mariaisabelsf&bg_color=0D1117&color=C9D1D9&line=00F5FF&point=8B5CF6&area=true&area_color=0D6E91&hide_border=true&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de atividade do GitHub"/>
-</a>
-
-</div>
-
----
-
-## `06` // Conquistas Desbloqueadas
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=mariaisabelsf&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=4" alt="Troféus do GitHub"/>
-</a>
-
-</div>
-
----
-
-## `07` // Matriz de Contribuições
-
-<div align="center">
-
-<img width="95%" src="https://raw.githubusercontent.com/mariaisabelsf/mariaisabelsf/output/snake.svg" alt="Animação da cobrinha nas contribuições"/>
-
-</div>
-
----
-
-## `08` // Conecte-se Comigo
+## `05` // Conecte-se Comigo
 
 <div align="center">
 
